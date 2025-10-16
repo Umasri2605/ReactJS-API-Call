@@ -18,7 +18,7 @@ function Products() {
               products.map((product)=>{
                 return <li>{product.title}</li>
 
-              })
+               })
            } 
       </ul>
     </div>
